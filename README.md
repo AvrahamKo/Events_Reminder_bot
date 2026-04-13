@@ -19,3 +19,5 @@ A smart Telegram Bot built with Python to manage personal events and daily remin
 2. Install dependencies: `pip install -r requirements.txt`.
 3. Create a `.env` file with your `TELEGRAM_TOKEN`.
 4. Run `python bot.py`.
+
+<img width="871" height="725" alt="image" src="https://github.com/user-attachments/assets/a4747a0e-f79a-44d4-a319-010565c4fb7a" />
