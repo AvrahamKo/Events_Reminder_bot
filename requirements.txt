@@ -1,0 +1,8 @@
+# Core bot library + APScheduler-backed JobQueue
+python-telegram-bot[job-queue]==21.6
+
+# Environment variable loading
+python-dotenv==1.0.1
+
+# Timezone support (Israel / Asia Jerusalem)
+pytz==2024.2

@@ -1,0 +1,13 @@
+# Environment — never commit real tokens
+.env
+
+# SQLite database (user data)
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
